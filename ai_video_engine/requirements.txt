@@ -1,0 +1,18 @@
+# Web Framework
+django
+
+# AI & Video Generation
+diffusers
+transformers
+accelerate
+opencv-python
+pillow
+imageio[ffmpeg]
+
+# PDF Intelligence (From our previous work)
+langchain
+langchain-ollama
+langchain-community
+PyPDF2
+faiss-cpu
+sentence-transformers
